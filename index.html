@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Web giới thiệu bản thân</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:#fdf6f8;
+}
+
+/* MENU */
+header{
+  background:#fff;
+  padding:15px 40px;
+  position:sticky;
+}
+
+.menu{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:28px;
+  font-weight:bold;
+  color:#f48fb1;
+}
+
+nav a{
+  margin-left:10px;
+  padding:10px 22px;
+  border-radius:25px;
+  background:#fde4ec;
+  color:#555;
+  text-decoration:none;
+}
+
+nav a:hover{
+  background:#f48fb1;
+  color:#fff;
+}
+
+/* SECTION */
+section{padding:100px 80px}
+
+/* HOME */
+#home{
+  background:url('https://i.pinimg.com/1200x/ea/fb/c4/eafbc4ea6fe1c7fb600dead974bb0fd8.jpg') center/cover;
+  display:flex;
+  align-items:center;
+}
+
+.overlay{
+  background:rgba(255,255,255,0.78);
+  padding:70px;
+  border-radius:30px;
+  max-width:750px;
+  margin-left:auto;
+}
+
+#home h1{font-size:48px}
+#home p{font-size:22px}
+
+/* TIÊU ĐỀ */
+h2{
+  text-align:center;
+  color:#f48fb1;
+  font-size:36px;
+}
+
+/* ABOUT */
+#about{background:#fff0f6}
+
+table{
+  margin:auto;
+  border-collapse:collapse;
+  background:#fff;
+  font-size:20px;
+}
+
+td{
+  padding:15px 100px;
+  border:1px solid #f8bbd0;
+}
+
+.avatar{
+  float:right;
+  width:300px;
+  border-radius:50px;
+}
+
+/* PERSONALITY */
+#personality{background:#fff}
+
+.info-box{
+  width:80%;
+  margin:auto;
+  background:#fff0f6;
+  padding:30px;
+  border-radius:20px;
+  font-size:20px;
+}
+
+.info-box h3{color:#f48fb1}
+
+.hobby-gallery{
+  display:flex;
+  gap:15px;
+}
+
+.hobby-gallery img{
+  width:30%;
+  height:160px;
+  border-radius:15px;
+}
+
+/* GALLERY */
+#gallery{background:#fde4ec}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.gallery img{
+  width:100%;
+  height:230px;
+  object-fit:cover;
+  border-radius:25px;
+}
+
+/* MEDIA */
+#music,#video{text-align:center}
+#music{background:#fff0f6}
+#video{background:#fde4ec}
+
+audio{width:500px}
+video{
+  width:1000px;
+  border-radius:25px;
+}
+
+/* CONTACT */
+#contact{
+  background:#ffeef3;
+  text-align:center;
+  font-size:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="menu">
+    <div class="logo">My Profile</div>
+    <nav>
+      <a href="#home"><b>Trang chủ</b></a>
+      <a href="#about"><b>Giới thiệu</b></a>
+      <a href="#gallery"><b>Hình ảnh</b></a>
+      <a href="#music"><b>Âm nhạc</b></a>
+      <a href="#video"><b>Video</b></a>
+      <a href="#contact"><b>Liên hệ</b></a>
+    </nav>
+  </div>
+</header>
+<section id="home">
+  <div class="overlay">
+    <h1>Don’t forget to breathe</h1>
+    <p>Everything is going to be okay.<br>Đây là website giới thiệu bản thân của tôi.</p>
+  </div>
+</section>
+<section id="about">
+  <h2>Thông tin cá nhân</h2>
+<img src="https://files.catbox.moe/tth4cf.JPG" class="avatar">
+  <table>
+    <tr><td><b>Họ tên</b></td><td>Trương Gia Hân</td></tr>
+    <tr><td><b>Ngày sinh</b></td><td>05/02/2008</td></tr>
+    <tr><td><b>Nơi học tập</b></td><td>Trường THPT Nguyễn Trân</td></tr>
+    <tr><td><b>Lớp</b></td><td>12A2</td></tr>
+    <tr><td><b>Nơi ở</b></td><td>365 Nguyễn Chí Thanh, Gia Lai</td></tr>
+    <tr><td><b>Email</b></td><td>hantanthanh1@gmail.com</td></tr>
+  </table>
+</section>
+<section id="personality">
+  <div class="info-box">
+    <h3>🌸 Tính cách</h3>
+    <ul>
+      <li>Vui vẻ, hòa đồng, thân thiện</li>
+      <li>Có trách nhiệm trong học tập</li>
+      <li>Luôn cố gắng hoàn thành nhiệm vụ</li>
+    </ul>
+    <h3>🎀 Sở thích</h3>
+    <ul>
+      <li>Nghe nhạc, xem phim</li>
+      <li>Chụp ảnh, du lịch</li>
+      <li>Đọc sách</li>
+    </ul>
+     <div class="hobby-gallery">
+      <img src="https://i.pinimg.com/1200x/06/86/c4/0686c4b1c165acda262658c1bdfeed8c.jpg">
+      <img src="https://i.pinimg.com/originals/76/09/46/7609468e97e15d1da8d14d534be7366c.gif">
+      <img src="https://i.pinimg.com/1200x/3e/12/de/3e12dee748f5b9405e8a6df11147f733.jpg">
+    </div>
+    <h3>🌱 Sở đoản</h3>
+    <ul>
+      <li>Đôi khi thiếu tự tin</li>
+      <li>Quản lý thời gian chưa tốt</li>
+    </ul>
+  </div>
+</section>
+<section id="gallery">
+  <h2>Hình ảnh yêu thích</h2>
+  <div class="gallery">
+    <img src="https://i.pinimg.com/736x/37/cb/c1/37cbc130d3415884d3427d57c82cdc39.jpg">
+    <img src="https://i.pinimg.com/736x/fa/66/a4/fa66a4e45444c9ad9c9c4d1bc61fbfef.jpg">
+    <img src="https://i.pinimg.com/736x/10/c4/25/10c425163c51b9df9c7a7856e752a533.jpg">
+    <img src="https://i.pinimg.com/736x/e9/10/57/e91057f28d7735e505381f424f31d117.jpg">
+    <img src="https://i.pinimg.com/1200x/63/82/d5/6382d53d968b86d5be27ab7753ff0d2b.jpg">
+    <img src="https://i.pinimg.com/736x/60/0c/b6/600cb65bd5f67e70a8fac0909e4c1ee6.jpg">
+  </div>
+</section>
+
+<section id="music">
+  <h2>Âm nhạc yêu thích</h2>
+  <audio controls src="https://files.catbox.moe/z5w7wd.mp3"></audio>
+</section>
+<section id="video">
+  <h2>Video yêu thích</h2>
+  <video controls src="https://files.catbox.moe/f2a9gd.mp4"></video>
+</section>
+<section id="contact">
+  <h2>Liên hệ</h2>
+  <p>Email: __________@gmail.com</p>
+  <a href="http://thptnguyentran.edu.vn/"
+   style="color:#f48fb1; font-weight:bold;">
+  THPT NGUYỄN TRÂN</a>
+</section>
+</body>
+</html>
+
+
